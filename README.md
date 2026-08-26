@@ -85,6 +85,7 @@ A curated list of amazingly awesome freelancer resources and shiny things.
 
 ## Tools
 * [洋蔥路由器](https://zh.wikipedia.org/wiki/Tor) - 保護自由工作者在網咖工作，也能安安全全的。
+* [Toolkit Labs Invoice](https://ytinumoc.github.io/toolkitlabs-invoice/) — free browser invoice + receipt PDF, no account. [Commercial EUR 249 one-time](https://buy.stripe.com/bJeeVea187TScZwb095Ne0k?client_reference_id=awesome-freelancer-tw-v1): white-label PDFs, 6 templates, CSV batch CLI.
 
 ## Articles
 * [十個超中肯建議](http://animapp.tw/blog/insight/topic/1686-10-tips-for-surviving-as-a-freelance-artist.html)
