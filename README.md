@@ -84,6 +84,7 @@ A curated list of amazingly awesome freelancer resources and shiny things.
 * https://legaltemplates.net/
 
 ## Tools
+* [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/) - Free browser freelance tools: invoice, quote, timesheet, SOW, proposal outline (no signup)
 * [洋蔥路由器](https://zh.wikipedia.org/wiki/Tor) - 保護自由工作者在網咖工作，也能安安全全的。
 
 ## Articles
