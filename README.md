@@ -63,6 +63,7 @@ A curated list of amazingly awesome freelancer resources and shiny things.
 *找工作*
 * [Taiwan Awesome Job Boards](https://github.com/freelancer-tw/awesome-job-boards-taiwan)
 ### Remote Job
+   * [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
    * https://github.com/levelsio/awesome-remote-job/
    * https://github.com/lukasz-madon/awesome-remote-job
 
